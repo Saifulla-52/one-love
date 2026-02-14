@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Nunito:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SECTION 1: LANDING PAGE -->
+    <div class="hanging-decorations"></div>
+    <section id="landing-page" class="page active">
+        <div class="content">
+            <div class="content">
+                <div class="hearts-container">
+                    <!-- Javascript will populate hearts here -->
+                </div>
+
+                <div class="title-container">
+                    <h1 class="main-title">Happy Valentine's Day<br>My Babyy</h1>
+                </div>
+
+                <div class="image-container">
+                    <!-- Cute Couple Art -->
+                    <div class="cute-couple-container">
+                        <div class="couple-emojis">
+                            <span>😘</span>
+                            <span class="heart-pulse">❤️</span>
+                            <span>😍</span>
+                        </div>
+                        <div class="kiss-mark">💋</div>
+                    </div>
+                </div>
+
+                <button class="next-btn" onclick="nextPage('landing-page', 'photo-page')">
+                    <span>&gt;</span>
+                </button>
+            </div>
+    </section>
+
+    <!-- SECTION 2: PHOTO FRAME PAGE -->
+    <section id="photo-page" class="page">
+        <div class="content">
+            <h2 class="sub-title">You + Me Forever</h2>
+
+            <div class="photo-frame collage-frame">
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="assets/Photo1.jpg" alt="Us 1"
+                            onerror="this.src='https://placehold.co/300x400/FFCDD2/D32F2F?text=Photo+1'">
+                    </div>
+                    <div class="photo-item">
+                        <img src="assets/Photo2.jpg" alt="Us 2"
+                            onerror="this.src='https://placehold.co/300x400/FFCDD2/D32F2F?text=Photo+2'">
+                    </div>
+                    <div class="photo-item">
+                        <img src="assets/Photo3..jpg" alt="Us 3"
+                            onerror="this.src='https://placehold.co/300x400/FFCDD2/D32F2F?text=Photo+3'">
+                    </div>
+                    <div class="photo-item">
+                        <img src="assets/Photo4.jpg" alt="Us 4"
+                            onerror="this.src='https://placehold.co/300x400/FFCDD2/D32F2F?text=Photo+4'">
+                    </div>
+                </div>
+                <div class="hearts-border"></div>
+            </div>
+
+            <div class="xoxo">xoxo</div>
+
+            <p class="click-instruction">click me!</p>
+            <button class="next-btn" onclick="nextPage('photo-page', 'note-page')">
+                <span>&gt;</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECTION 3: NOTE PAGE -->
+    <section id="note-page" class="page">
+        <div class="content">
+            <h2 class="sub-title">You don't know !!</h2>
+
+            <div class="note-paper">
+                <div class="tape-strip"></div>
+                <p>
+                    To myy princess<br><br>
+                    You make my life awesomm and so superb , lucky to have you , luvyuu soo much and very excited to luv
+                    yu further and keep luvingg you 😘.This is again just a day with the name Valentines where I am
+                    confessing again to you but this armaan is gonna luvyuu everyday like hellll , my sweettu babyyy ,
+                    mwahhh.
+                </p>
+                <div class="floating-hearts">
+                    ❤️ 💕 💖
+                </div>
+            </div>
+
+            <p class="click-instruction">click me!</p>
+            <button class="next-btn" onclick="nextPage('note-page', 'bouquet-page')">
+                <span>&gt;</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECTION 4: BOUQUET PAGE -->
+    <section id="bouquet-page" class="page">
+        <div class="content">
+            <div class="message-bubble top-left">
+                Jyoshna's pagluuu 😋
+            </div>
+
+            <div class="bouquet-container">
+                <!-- Red Rose Bouquet Image -->
+                <img src="https://images.pexels.com/photos/931162/pexels-photo-931162.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Red Rose Bouquet" class="bouquet-image-real"
+                    onerror="this.src='https://placehold.co/300x300/FFCDD2/D32F2F?text=Roses'">
+            </div>
+
+            <div class="message-bubble bottom-left">
+                Crazyy about my girlfirend 🤪
+            </div>
+
+            <div class="message-bubble top-right">
+                Proud to flex my baddie 😤
+            </div>
+
+            <div class="message-bubble bottom-right">
+                Awesome to be Jyoshnaholic
+            </div>
+
+            <!-- Restart Button or Final Message -->
+            <button class="restart-btn" onclick="location.reload()">
+                Start Over ↺
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

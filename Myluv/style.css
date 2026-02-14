@@ -1,0 +1,397 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #fff0f3 0%, #ffcce0 100%);
+    /* Sweet Light Pink Gradient */
+    color: #880e4f;
+    /* Deep Maroon/Pink text for contrast */
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.page {
+    display: none;
+    /* Hidden by default */
+    width: 100%;
+    max-width: 600px;
+    /* Mobile-first container */
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* Typography */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.next-btn {
+    background-color: white;
+    color: #ff4d4d;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, background-color 0.2s;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.next-btn:hover {
+    transform: scale(1.1);
+    background-color: #ffe6e6;
+}
+
+.restart-btn {
+    background-color: white;
+    color: #ff4d4d;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 30px;
+    font-family: 'Pacifico', cursive;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Section 1: Landing Page */
+#landing-page .cute-couple-container {
+    position: relative;
+    padding: 20px;
+}
+
+.couple-emojis {
+    font-size: 6rem;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(4px 4px 0px rgba(0, 0, 0, 0.1));
+}
+
+.heart-pulse {
+    font-size: 4rem;
+    animation: heartbeat 1.5s infinite ease-in-out;
+}
+
+.kiss-mark {
+    position: absolute;
+    font-size: 3rem;
+    top: -10px;
+    right: 10%;
+    transform: rotate(25deg);
+    animation: float 3s infinite ease-in-out;
+    opacity: 0.8;
+}
+
+/* Section 2: Photo Page */
+#photo-page .photo-frame {
+    width: 300px;
+    /* Fallback */
+    height: 300px;
+    /* Fallback */
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin: 0 auto;
+    transform: rotate(-3deg);
+    border: 1px solid #eee;
+    transition: transform 0.3s ease;
+}
+
+/* New Collage Styles */
+#photo-page .collage-frame {
+    width: 85%;
+    /* Take more width */
+    max-width: 500px;
+    /* Cap width */
+    height: auto;
+    aspect-ratio: 1 / 1;
+    /* Keep square-ish aspect */
+    padding: 15px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.photo-item {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: #FFCDD2;
+    /* Placeholder bg */
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.photo-item:hover img {
+    transform: scale(1.1);
+}
+
+
+
+#photo-page .hearts-border {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    border: 2px dashed #FFAB91;
+    /* Pastel Orange/Peach */
+    border-radius: 15px;
+    pointer-events: none;
+}
+
+#photo-page .xoxo {
+    font-family: 'Indie Flower', cursive;
+    font-size: 4rem;
+    color: rgba(255, 255, 255, 0.8);
+    transform: rotate(15deg);
+    position: absolute;
+    right: 20px;
+    top: 50%;
+}
+
+/* Section 3: Note Page */
+#note-page .note-paper {
+    background-color: #FFF9C4;
+    /* Pale yellow */
+    color: #5D4037;
+    padding: 30px;
+    width: 80%;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    /* Softer shadow */
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    position: relative;
+    transform: rotate(2deg);
+    border: 1px solid #FFF176;
+}
+
+#note-page .tape-strip {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Section 4: Bouquet Page */
+#bouquet-page .message-bubble {
+    background-color: white;
+    color: #D32F2F;
+    padding: 15px 25px;
+    border-radius: 20px;
+    font-family: 'Great Vibes', cursive;
+    /* Use new font here too */
+    font-size: 1.5rem;
+    position: absolute;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    max-width: 180px;
+    border: 1px solid #FFCDD2;
+}
+
+/* Hanging Hearts Decoration */
+.hanging-decorations {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    z-index: 1000;
+    pointer-events: none;
+    background-image: url('data:image/svg+xml;utf8,<svg width="100" height="150" viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg"><line x1="50" y1="0" x2="50" y2="100" stroke="%23ffcce0" stroke-width="2"/><path d="M50 100 Q30 80 50 60 Q70 80 50 100 Z" fill="%23ff4d4d" /></svg>');
+    background-repeat: repeat-x;
+    background-size: 50px 75px;
+    /* Adjust size */
+    opacity: 0.8;
+}
+
+#bouquet-page .top-left {
+    top: 15%;
+    /* Dropped down */
+    left: 2%;
+    transform: rotate(-5deg);
+}
+
+#bouquet-page .top-right {
+    top: 15%;
+    /* Dropped down */
+    right: 2%;
+    transform: rotate(5deg);
+}
+
+#bouquet-page .bottom-left {
+    bottom: 20%;
+    /* Lowered */
+    left: 2%;
+    transform: rotate(3deg);
+}
+
+#bouquet-page .bottom-right {
+    bottom: 20%;
+    /* Lowered */
+    right: 2%;
+    transform: rotate(-5deg);
+}
+
+.restart-btn {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    color: #ff4d4d;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Pacifico', cursive;
+    z-index: 100;
+    white-space: nowrap;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bouquet-image-real {
+    width: 280px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.2));
+    animation: float 3s ease-in-out infinite;
+    display: block;
+    margin: 30px auto;
+}
+
+#bouquet-page .placeholder-image.bouquet-image {
+    font-size: 10rem;
+    margin: 50px 0;
+    display: block;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    #photo-page .xoxo {
+        font-size: 3rem;
+        right: 10px;
+    }
+
+    #note-page .note-paper {
+        font-size: 1.2rem;
+        padding: 20px;
+    }
+
+    #bouquet-page .message-bubble {
+        font-size: 1rem;
+        padding: 10px 15px;
+    }
+}
